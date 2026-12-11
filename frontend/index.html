@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MarketPlus AI</title>
+    <meta name="description" content="Pre-market move and direction outlook for ten large US stocks." />
+    <meta name="theme-color" content="#080B0A" />
+    <script>
+      // Apply the saved theme before the page paints, so there is no flash of the wrong colours.
+      try { if (localStorage.getItem('theme') === 'light') { document.documentElement.dataset.theme = 'light'; document.querySelector('meta[name=theme-color]').content = '#F5F7F6' } } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+.env
+PROGRESS.md
+data/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+frontend/dist/
+# private notes, kept locally
+CLAUDE.md
+IMPROVEMENT_LOG.md
+.claude/

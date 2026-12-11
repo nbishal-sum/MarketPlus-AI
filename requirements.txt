@@ -1,0 +1,18 @@
+# Week 1: data pipeline
+pandas
+numpy
+yfinance
+requests
+exchange_calendars
+
+# Week 2: sentiment
+torch
+transformers
+
+# Week 3: models
+lightgbm
+scikit-learn
+
+# Week 5: app (frontend lives in frontend/, uses npm)
+fastapi
+uvicorn
